@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+out/
+target/
+*.iml
+
+# IDE — IntelliJ
+.idea/
+
+# IDE — VS Code
+.vscode/
+
+# IDE — Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# Logs / temp
+*.log
+*.tmp
+*.swp
